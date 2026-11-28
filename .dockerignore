@@ -1,0 +1,7 @@
+.venv
+out
+out1
+.git
+**/__pycache__
+.pytest_cache
+*.pdf

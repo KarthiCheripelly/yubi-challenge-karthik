@@ -1,0 +1,5 @@
+# Runtime needs only the Python standard library. These pins are for the test suite.
+pytest==8.3.3
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0

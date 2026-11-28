@@ -1,0 +1,9 @@
+[project]
+name = "voiceguard"
+version = "1.0.0"
+description = "Policy & safety auditing for autonomous voice-agent call transcripts"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
