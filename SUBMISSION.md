@@ -2,7 +2,7 @@
 **Candidate Name:** Cheripelly Karthik
 **Institution & Roll Identifier:** IIT Madras | CS23B081
 **GitHub Repository Link:** https://github.com/KarthiCheripelly/yubi-challenge-karthik
-**Target Commit Hash:** [COMMIT SHA]
+**Target Commit Hash:** 102f027a475ccd709a48b99c4eb88ff323643a90 (code; this line was added in the next commit)
 
 ## 1. Problem Definition
 AI voice agents make about 100k calls a day for collections, sales and service. Nobody can listen to all of them, yet one bad
