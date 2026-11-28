@@ -1,7 +1,7 @@
 **Submission Header:** Problem 4 – AI Voice Agent Safety & Invariant Verification
-**Candidate Name:** [YOUR FULL NAME]
-**Institution & Roll Identifier:** IIT Madras | [ROLL NUMBER]
-**GitHub Repository Link:** [REPO URL]
+**Candidate Name:** Cheripelly Karthik
+**Institution & Roll Identifier:** IIT Madras | CS23B081
+**GitHub Repository Link:** https://github.com/KarthiCheripelly/yubi-challenge-karthik
 **Target Commit Hash:** [COMMIT SHA]
 
 ## 1. Problem Definition
